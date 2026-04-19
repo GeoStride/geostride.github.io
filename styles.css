@@ -1,4 +1,4 @@
-/* GeoRaid marketing — premium dark theme */
+/* GeoStride marketing — premium dark theme */
 :root {
   --bg-deep: #030306;
   --bg-card: #0c0e14;
@@ -88,8 +88,8 @@ img {
 }
 
 .logo img {
-  width: 40px;
-  height: 40px;
+  width: 150px;
+  height: 50px;
   border-radius: 10px;
 }
 
