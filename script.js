@@ -1,6 +1,6 @@
 (function () {
   const cfg = window.GEORAID_CONFIG || {};
-  const apkUrl = cfg.androidApkUrl || 'downloads/GeoRaid.apk';
+  const apkUrl = cfg.androidApkUrl || 'downloads/GeoStride.apk';
   document.querySelectorAll('#btn-android, [data-apk-link]').forEach((el) => {
     el.setAttribute('href', apkUrl);
   });
