@@ -1,8 +1,13 @@
 (function () {
   const cfg = window.GEORAID_CONFIG || {};
   const apkUrl = cfg.androidApkUrl || 'downloads/GeoStride.apk';
+  const playStoreUrl =
+    cfg.playStoreUrl || 'https://play.google.com/store/apps/details?id=com.georaid.app';
   document.querySelectorAll('#btn-android, [data-apk-link]').forEach((el) => {
     el.setAttribute('href', apkUrl);
+  });
+  document.querySelectorAll('[data-play-store-link]').forEach((el) => {
+    el.setAttribute('href', playStoreUrl);
   });
 
   const header = document.querySelector('.site-header');
